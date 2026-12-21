@@ -1,7 +1,9 @@
 ifeq ($(strip $(TB_J706F_VENDOR_PROFILE)),android11-row)
 j706f_vendor_root := $(call my-dir)/proprietary/android11-row
+else ifeq ($(strip $(TB_J706F_VENDOR_PROFILE)),android12-zui)
+j706f_vendor_root := $(call my-dir)/proprietary/android12-zui
 else
-$(error Set TB_J706F_VENDOR_PROFILE to android11-row before inheriting TB-J706F-vendor.mk)
+$(error Set TB_J706F_VENDOR_PROFILE to android11-row or android12-zui before inheriting TB-J706F-vendor.mk)
 endif
 
 # Stock userspace libraries remain local until their dependencies are validated.

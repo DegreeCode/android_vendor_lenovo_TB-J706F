@@ -10,6 +10,10 @@ import tempfile
 ROOT = Path(__file__).resolve().parent
 # Archive digest, image directory, super extent, vendor byte offset.
 SOURCES = {
+    "android12-zui": (
+        "5af3271e2c236012ce5888c3bb676cc662bdd47e7e9ad9c0c8fbc50228b3888c",
+        "TB-J706F_14.0.280/image", "super_5.img", 0,
+    ),
     "android11-row": (
         "45b22e6f9800ed903ac870332d75e8037073712ceea1304758ed3e358f1a51b3",
         "TB-J706F_S630601_230828_ROW_SVC/image", "super_4.img", 2347761664,

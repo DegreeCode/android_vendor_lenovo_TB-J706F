@@ -5,3 +5,6 @@
 !/android11-row/
 /android11-row/*
 !/android11-row/proprietary-files.txt
+!/android12-zui/
+/android12-zui/*
+!/android12-zui/proprietary-files.txt
