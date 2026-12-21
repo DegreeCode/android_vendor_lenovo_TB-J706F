@@ -1,0 +1,7 @@
+/*
+!/.gitignore
+!/extract-files.py
+!/TB-J706F-vendor.mk
+!/android11-row/
+/android11-row/*
+!/android11-row/proprietary-files.txt
